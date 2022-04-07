@@ -1,5 +1,7 @@
 # Version 0: Create Project and basic classes
 
+## Description
+
 We are craeting a **Java SE project** with three classes and five operations to _manage a Credit Card._
 
 Classes:
@@ -16,3 +18,7 @@ Operations:
 * 2-changePin
 * 3-transfer
 * 4-deposit
+
+## Topics
+
+### Ask-io or methods-io
