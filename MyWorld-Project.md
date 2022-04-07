@@ -1,0 +1,17 @@
+## Version 0
+
+We are craeting a **Java SE project** with three classes and five operations to _manage a Credit Card._
+
+Classes:
+* Main
+  * while loop with all options
+  * every operation un `public static void` within Main class
+  * `ArrayList` where we save all users
+* User (just an `@Entit`y class)
+* Card  (just an `@Entity` class)
+
+Operations:
+* 1-createUser
+* 2-changePin
+* 3-transfer
+* 4-deposit
