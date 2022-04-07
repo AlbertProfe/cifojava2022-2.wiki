@@ -1,4 +1,4 @@
-## Version 0
+# Version 0: Create Project and basic classes
 
 We are craeting a **Java SE project** with three classes and five operations to _manage a Credit Card._
 
