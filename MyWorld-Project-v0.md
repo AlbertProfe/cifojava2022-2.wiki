@@ -25,7 +25,8 @@ Operations:
 
 ### Methods implemention
 
-## Output: images
+## Output: images amd links
 
-![Ouput executin (1)](https://drive.google.com/file/d/15aIcZ5bHlYdLqHC-adOWElp9oxQa-ax7/view?usp=sharing)
+Ouput execution (1) [JAVA SE IntellJidea, JAVA1 6](https://drive.google.com/file/d/15aIcZ5bHlYdLqHC-adOWElp9oxQa-ax7/view?usp=sharing).
+
 
