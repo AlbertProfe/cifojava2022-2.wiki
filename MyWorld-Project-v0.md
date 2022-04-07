@@ -25,3 +25,7 @@ Operations:
 
 ### Methods implemention
 
+## Output: images
+
+![Ouput executin (1)](https://drive.google.com/file/d/15aIcZ5bHlYdLqHC-adOWElp9oxQa-ax7/view?usp=sharing)
+
