@@ -4,6 +4,7 @@ We are craeting a **Java SE project** with three classes and five operations to 
 
 Classes:
 * Main
+  * just one `Scanner reader`
   * while loop with all options
   * every operation un `public static void` within Main class
   * `ArrayList` where we save all users
