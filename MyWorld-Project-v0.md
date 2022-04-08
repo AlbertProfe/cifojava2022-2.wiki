@@ -8,12 +8,13 @@ Classes:
 * Main
   * just one `Scanner reader`
   * while loop with all options
+  * options and features (operations) defined by if-else-if
   * every operation un `public static void` within Main class
   * `ArrayList` where we save all users
 * User (just an `@Entit`y class)
 * Card  (just an `@Entity` class)
 
-Operations:
+**Features** to user (operations in `public static` in Main):
 * 1-createUser
 * 2-changePin
 * 3-transfer
