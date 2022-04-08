@@ -23,6 +23,10 @@ Operations:
 
 ### Ask-io or methods-io
 
+We tried both branches and eventually we are going to use `io-ask`
+* [io-ask](https://github.com/AlbertProfe/cifojava2022-2/tree/io-ask)
+* [io-methods](https://github.com/AlbertProfe/cifojava2022-2/tree/io-methods)
+
 ### Methods implemention
 
 ## Output: images amd links
