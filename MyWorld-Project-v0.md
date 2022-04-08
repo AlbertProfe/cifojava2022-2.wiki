@@ -29,6 +29,9 @@ We tried both branches and eventually we are going to use `io-ask`
 
 ### Methods implemention
 
+changePin: [changePin](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L68)
+isCard; [isCard](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L107)
+
 ## Output: images amd links
 
 Ouput execution (1) JAVA SE IntellJidea, JAVA 16
