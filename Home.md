@@ -1,6 +1,6 @@
 # Welcome to the cifojava2022-2 wiki!
 
-Topics to explore:
+## Topics to explore:
 
 * **SDK** Java
 * IntellJ Idea
