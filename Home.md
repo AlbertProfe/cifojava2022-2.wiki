@@ -5,6 +5,9 @@
 * **SDK** Java
 * IntellJ Idea
 * GitHub.com
+  * Commit-Push
+  * Pull-request
+  * Branches
 * Loose-Coupling
 * `Static `and non-static methods
 * `@Entity` class and non-`@Entity` class
