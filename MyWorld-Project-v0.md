@@ -30,6 +30,8 @@ We tried and tested both branches and eventually we are going to use `io-ask` so
 
 ### Methods implemention
 
+**Main**
+
 * `public static void changePin(Scanner reader, ArrayList<User> users)` : [changePin](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L68)
 *  `public static int isCardNumber(int cardNumber, ArrayList<User> users)` ; [isCard](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L107)
 *  `public static void updatePin (Scanner reader, ArrayList<User> users , int position)` ; [updatePin](https://github.com/AlbertProfe/cifojava2022-2/blob/32578667029a346cfb47dc0a66d7850b573468f1/MyWorld/src/com/company/Main.java#L120)
@@ -37,7 +39,10 @@ We tried and tested both branches and eventually we are going to use `io-ask` so
 *  `public static boolean isAmount(Scanner reader, ArrayList<User> users, int position, Double aomunt)` ; [isAmount](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Main.java#L144)
 *  `public static void makeTransfer(int originPosition, int destinationPosition, Double amount, ArrayList<User> users)` ; [makeTransfer](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Main.java#L150)
 
+**Card**
 
+*  `public void removeAmount(Double aomunt)` ; [removeAmount](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Card.java#L62)
+*  `ublic void addAmount(Double aomunt)` ; [addAmount](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Card.java#L66)
 
 
 ## Output: images amd links
