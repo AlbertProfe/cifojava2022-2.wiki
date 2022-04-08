@@ -38,3 +38,7 @@ We tried and tested both branches and eventually we are going to use `io-ask` so
 Ouput execution (1) JAVA SE IntellJidea, JAVA 16
 ![Ouput execution (1) JAVA SE IntellJidea, JAVA1 6](https://drive.google.com/uc?export=view&id=15aIcZ5bHlYdLqHC-adOWElp9oxQa-ax7)
 
+Ouput execution (2) JAVA SE IntellJidea, JAVA 16
+![Ouput execution (2) JAVA SE IntellJidea, JAVA1 6](https://drive.google.com/uc?export=view&id=1qXjMG02qieyDjWPyx438yRf5kvYqwGK7)
+
+
