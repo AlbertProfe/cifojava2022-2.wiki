@@ -23,14 +23,14 @@ Operations:
 
 ### Ask-io or methods-io
 
-We tried both branches and eventually we are going to use `io-ask`
+We tried and tested both branches and eventually we are going to use `io-ask` so far
 * [io-ask](https://github.com/AlbertProfe/cifojava2022-2/tree/io-ask)
 * [io-methods](https://github.com/AlbertProfe/cifojava2022-2/tree/io-methods)
 
 ### Methods implemention
 
-* changePin: [changePin](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L68)
-* isCard; [isCard](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L107)
+* `public static void changePin(Scanner reader, ArrayList<User> users)` : [changePin](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L68)
+*  `public static int isCardNumber(int cardNumber, ArrayList<User> users)` ; [isCard](https://github.com/AlbertProfe/cifojava2022-2/blob/7dc7ad289a2fff6f3395b539e51a401676604079/MyWorld/src/com/company/Main.java#L107)
 
 ## Output: images amd links
 
