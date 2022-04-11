@@ -44,9 +44,10 @@ We tried and tested both branches and eventually we are going to use `io-ask` so
 *  `public static void updatePin (Scanner reader, ArrayList<User> users , int position)` ; [updatePin](https://github.com/AlbertProfe/cifojava2022-2/blob/32578667029a346cfb47dc0a66d7850b573468f1/MyWorld/src/com/company/Main.java#L120)
 *  `public static boolean isAmount(Scanner reader, ArrayList<User> users, int position, Double aomunt)` ; [isAmount](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Main.java#L144)
 
-**Main Service**
+**Main Utils**
 
-
+*  `public static String ask(Scanner reader, String string)` ; [ask](https://github.com/AlbertProfe/cifojava2022-2/blob/02258160d1c9db1556dc2033b7fcca1c5dbe0a17/MyWorld/src/com/company/Main.java#L123)
+ 
 
 **Card**
 
