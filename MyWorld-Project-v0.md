@@ -11,10 +11,10 @@ Classes:
   * options and features (operations) defined by if-else-if
   * every operation un `public static void` within Main class
   * `ArrayList` where we save all users
-* User (just an `@Entit`y class)
-* Card  (just an `@Entity` class)
+* [User](https://github.com/AlbertProfe/cifojava2022-2/blob/master/MyWorld/src/com/company/User.java) ( just an `@Entit`y class)
+* [Card](https://github.com/AlbertProfe/cifojava2022-2/blob/master/MyWorld/src/com/company/Card.java) ( just an `@Entity` class)
 
-**Features** to user (operations in `public static` in Main):
+**Features** to user (operations in `public static` methods in Main):
 * 1-createUser
 * 2-changePin
 * 3-transfer
