@@ -38,6 +38,9 @@ We tried and tested both branches and eventually we are going to use `io-ask` so
 *  `public static void transfer(Scanner reader, ArrayList users)` ; [transfer](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Main.java#L84)
 *  `public static boolean isAmount(Scanner reader, ArrayList<User> users, int position, Double aomunt)` ; [isAmount](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Main.java#L144)
 *  `public static void makeTransfer(int originPosition, int destinationPosition, Double amount, ArrayList<User> users)` ; [makeTransfer](https://github.com/AlbertProfe/cifojava2022-2/blob/c6c2c5a53e44f58d42ac4a182465401a89aa7dc6/MyWorld/src/com/company/Main.java#L150)
+*  `private static void makeDeposit(int position, Double amount, ArrayList<User> users)` ; [makeDeposit](https://github.com/AlbertProfe/cifojava2022-2/blob/02258160d1c9db1556dc2033b7fcca1c5dbe0a17/MyWorld/src/com/company/Main.java#L186)
+*  `public static int isCardNumberError(int cardNumber, ArrayList<User> users)` ; [isCardNumberError](https://github.com/AlbertProfe/cifojava2022-2/blob/02258160d1c9db1556dc2033b7fcca1c5dbe0a17/MyWorld/src/com/company/Main.java#L145)
+
 
 **Card**
 
