@@ -19,7 +19,8 @@
 * Unitary test (add test domain)
 * **Hashmap**
 
-## Versions:
+#  Versions
+## V0.0 : Basic Project MVC and Domains
 
 * [version 0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/7c2992ef72461d7f91f88b9a223e88cf7880d847): basic project approach, just 3 classes, **main**, and **user-card**
 * [version 0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/02258160d1c9db1556dc2033b7fcca1c5dbe0a17): implement four **features**: createUser, changePin, transfer, deposit
@@ -31,3 +32,8 @@
 * version 0.7: refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array
 * version 0.8: languages (hashmap)
 
+## V0.1 : Grow some classes
+
+* version 1.0: login
+* version 1.1: birding?
+* version 1.2: credit or debit card?
