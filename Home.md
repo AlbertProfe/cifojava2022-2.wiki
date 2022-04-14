@@ -27,7 +27,7 @@
 * [version 0.3](https://github.com/AlbertProfe/cifojava2022-2/tree/5e6fb80b90cd16ec2e7f9ce0d4e2b9d1ef1fa0ee): add **test domain**: createFakeUsers, printUsers
 * version 0.4: add **unitary tests**: testChangePin, testTransfer, testTransferCompleteProcess and deposit
 * version 0.5: add new feature **loan** and tested
-* version 0.6: refactor io to view
-* version 0.7: refactor users work with object user-card return instead of position within users-arraylist
+* version 0.6: refactor io to view (to send data, we package them into hashmap)
+* version 0.7: refactor users; it is better to work with object user-card return instead of position within users-arraylist to get/set user-card from/to array
 
 
