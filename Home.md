@@ -15,19 +15,19 @@
 * **Composition** and **inherence** relationships 
 * **Wrappers**: Integer, Double and `Valueof`
 * new Scanner(_input_)
-* Work on domains: frontcontroller, controller, service, utils, view and model
-* Unitary test (add domain test)
-* Hashmap
+* Work on domains **DDD**: frontcontroller, controller, service, utils, view and model
+* Unitary test (add test domain)
+* **Hashmap**
 
 ## Versions:
 
 * [version 0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/7c2992ef72461d7f91f88b9a223e88cf7880d847): basic project approach, just 3 classes, **main**, and **user-card**
 * [version 0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/02258160d1c9db1556dc2033b7fcca1c5dbe0a17): implement four **features**: createUser, changePin, transfer, deposit
-* [version 0.2](https://github.com/AlbertProfe/cifojava2022-2/tree/c90ffbe3af4d7e172f0722f1a537e735c13a9716): prepare project to **mvc**: create **packages**  
+* [version 0.2](https://github.com/AlbertProfe/cifojava2022-2/tree/c90ffbe3af4d7e172f0722f1a537e735c13a9716): refactor project to **mvc**: create **packages**, classes, refactor code and methods from Main class to frontController, controller, model, service and utils domains and classes. 
 * [version 0.3](https://github.com/AlbertProfe/cifojava2022-2/tree/5e6fb80b90cd16ec2e7f9ce0d4e2b9d1ef1fa0ee): add **test domain**: createFakeUsers, printUsers
 * version 0.4: add **unitary tests**: testChangePin, testTransfer, testTransferCompleteProcess and deposit
 * version 0.5: add new feature **loan** and tested
 * version 0.6: refactor io to view (to send data, we package them into hashmap)
-* version 0.7: refactor users; it is better to work with object user-card return instead of position within users-arraylist to get/set user-card from/to array
-
+* version 0.7: refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array
+* version 0.8: languages (hashmap)
 
