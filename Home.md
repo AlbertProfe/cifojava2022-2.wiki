@@ -2,14 +2,15 @@
 
 ## Topics to explore:
 
-* **SDK** Java
-* IntellJ Idea
+* **SDK** Java 16
+* IDE: IntellJ Idea
 * GitHub.com
   * Commit-Push
   * Pull-request
   * Branches
-* Loose-Coupling - Microservices - DDD (Domain-desing driven)
-* `Static `and non-static methods
+* Loose-Coupling - Microservices (and Nanoservices) - DDD (Domain-desing driven) - Clean Code
+* **MVC** pattern
+* `Static` and non-static methods
 * `@Entity` class and non-`@Entity` class
 * **Composition** and **inherence** relationships 
 * **Wrappers**: Integer, Double and `Valueof`
