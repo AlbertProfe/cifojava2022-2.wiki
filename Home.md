@@ -29,7 +29,10 @@
 * [ version 0.4](https://github.com/AlbertProfe/cifojava2022-2/tree/c78019c38eec17d465d5dd48cde862ef337de951): a: add **unitary tests**: testChangePin, testTransfer, testTransferCompleteProcess and deposit (to-do)
 * version 0.5: refactor io to view
   * version 0.5.1: refactor io to view (to send data, we package them into hashmap), createUser
-  * version 0.5.2: refactor test
+  * version 0.5.2: refactor test (work with a fake ArrayList of fake users)
+  * version 0.5.3: refactor changePin (io, front, controller, test)
+  * version 0.5.4: refactor transfer (io, front, controller, test)
+  * version 0.5.5: refactor deposit (io, front, controller, test)
 * version 0.6: add new feature **loan** and tested
 * version 0.7: refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array
 * version 0.8: languages (hashmap)
