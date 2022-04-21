@@ -31,12 +31,13 @@
   * version 0.5.1: refactor io to view (to send data, we package them into hashmap), createUser
   * version 0.5.2: refactor test (work with a fake ArrayList of fake users)
   * [version 0.5.3](https://github.com/AlbertProfe/cifojava2022-2/tree/476cb788c9b73e9a82f43066b5fd35428d9a514c): code response createUser
-  * version 0.5.4: refactor changePin (io, front, controller, test) and code response
-  * version 0.5.5: refactor transfer (io, front, controller, test) and code response
-  * version 0.5.6: refactor deposit (io, front, controller, test) and code response
-* version 0.6: add new feature **loan** and tested
-* version 0.7: refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array
-* version 0.8: languages (hashmap)
+  * version 0.5.4: test createUser
+  * version 0.5.5: refactor changePin (io, front, controller, test) and code response
+  * version 0.5.6: refactor transfer (io, front, controller, test) and code response
+  * version 0.5.7: refactor deposit (io, front, controller, test) and code response
+* version 0.6: refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array
+* version 0.7: *add new feature **loan** and tested* **PAC2**
+* version 0.8: ~~languages (hashmap)~~
 
 ## V0.1 : Grow some classes
 
