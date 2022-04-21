@@ -36,7 +36,7 @@
   * [version 0.5.5](https://github.com/AlbertProfe/cifojava2022-2/tree/a3749d49f5dc660434a8c3910bf5569d058e6ec9): changePin - fakeUsers to release
   * version 0.5.6: refactor transfer (io, front, controller, test) and code response
   * version 0.5.7: refactor deposit (io, front, controller, test) and code response
-* version 0.6: ~~refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array~~
+* ~~version 0.6: refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array~~
 * version 0.7: *add new feature **loan** and tested* **PAC2**
 * version 0.8: ~~languages (hashmap)~~
 
