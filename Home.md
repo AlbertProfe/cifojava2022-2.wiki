@@ -33,7 +33,7 @@
   * [version 0.5.3](https://github.com/AlbertProfe/cifojava2022-2/tree/476cb788c9b73e9a82f43066b5fd35428d9a514c): code response createUser
   * [version 0.5.4](https://github.com/AlbertProfe/cifojava2022-2/tree/1675cd68a5c50796076b752ef0a4262038735e93): refactor createUser (io, front, controller, test) and code response
   * [version 0.5.5](https://github.com/AlbertProfe/cifojava2022-2/tree/55c701f0daee657305f52ca86bb7d1ffe233a4a0): refactor changePin (io, front, controller, test) and code response
-  * [version 0.5.5](https://github.com/AlbertProfe/cifojava2022-2/tree/a3749d49f5dc660434a8c3910bf5569d058e6ec9): changePin - fakeUsers to release
+  * [version 0.5.5](https://github.com/AlbertProfe/cifojava2022-2/tree/a3749d49f5dc660434a8c3910bf5569d058e6ec9): changePin - add to controller and IOView *fakeUsers* for having fake users in release
   * [version 0.5.6](https://github.com/AlbertProfe/cifojava2022-2/tree/41bbe80bf11108a5ff3a718f78b5795a51a85670): refactor transfer (io, front, controller, test **debbug error**) and code response
   * version 0.5.6: refactor transfer (io, front, controller, test) and code response
   * version 0.5.7: refactor deposit (io, front, controller, test) and code response
