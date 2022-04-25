@@ -40,6 +40,7 @@
   * [version 0.5.6](https://github.com/AlbertProfe/cifojava2022-2/tree/050acb0179c092c6bed95248c93cd681022e0ab8): refactor transfer (io, front, controller, test) and code response
   * [version 0.5.7](https://github.com/AlbertProfe/cifojava2022-2/tree/ad9596e4a0c41f28cc1be16562ce1a85bb637c45): refactor deposit (io, front, controller, test) and code response
 * ~~version 0.6: refactor users; it is better to work with object user-card return instead of position within users-ArrayList to get/set user-card from/to array~~
+* version 0.6: release (minor changes)
 * version 0.7: *add new feature **loan** and tested* **PAC2**
 * version 0.8: ~~languages (hashmap)~~
 
