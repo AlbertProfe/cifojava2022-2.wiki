@@ -47,8 +47,7 @@
 ## V0.1 : Grow some classes
 
 * version 1.0: credit and debit card
-  * UML draft
-![UML draft](https://drive.google.com/uc?export=view&id=1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu)
-
+  * [UML draft](https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing) : UML with debit and credit classes and MVC
+* version 1.1
 
 
