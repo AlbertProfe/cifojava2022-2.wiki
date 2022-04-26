@@ -46,6 +46,7 @@
 
 ## V0.1 : Grow some classes
 
-* version 1.0: login
-* version 1.1: birding?
-* version 1.2: credit or debit card?
+* version 1.0: credit and debit card
+  * UML draft
+
+https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing
