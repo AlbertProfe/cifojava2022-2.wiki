@@ -44,7 +44,7 @@
 * version 0.7: *add new feature **loan** and tested* **PAC2**
 * version 0.8: ~~languages (hashmap)~~
 
-## V0.1 : Paypal-MyWorld (credit/debit)
+## V0.1 : PaypalCampus (user/admin/credit/debit)
 
 * version 1.0: credit and debit card
   * [UML draft](https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing) : UML with debit and credit classes and MVC
