@@ -48,6 +48,7 @@
 
 * version 1.0: credit and debit card
   * [UML draft](https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing) : UML with debit and credit classes and MVC
+* [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest
 * version 1.1
 
 
