@@ -56,6 +56,7 @@
     * cards<String, **Card**> (String : cardNumber)
     * Card has orders <String, List> (String : byMonthYear, orders is HashMap, List<**Order**>)
     * Order is Class
+    * [objects: user - card - order](https://drive.google.com/file/d/1_THutLsRD-q4ZT8vYCT_c3_kn9CQSU82/view?usp=sharing) 
   * new classes: order and login
   * new controllers
   * new menus
