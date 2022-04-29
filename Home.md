@@ -62,11 +62,12 @@
   * new IO
   * inherence families : user and card
 * [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest
-* version 1.1
-* version 1.9
-* version 1.9
-* version 1.9
-* version 1.9
+* version 1.1 Composition with Order class, refactor
+* version 1.2 Login
+* version 1.3 Inherence, card
+* version 1.4 Inherence, user
+* version 1.5 admin/user
+* version 1.6 list users
 
 
 
