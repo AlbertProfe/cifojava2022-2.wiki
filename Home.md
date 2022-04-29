@@ -63,5 +63,10 @@
   * inherence families : user and card
 * [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest
 * version 1.1
+* version 1.9
+* version 1.9
+* version 1.9
+* version 1.9
+
 
 
