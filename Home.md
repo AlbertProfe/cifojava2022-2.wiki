@@ -62,8 +62,8 @@
   * new menus
   * new IO
   * inherence families : user and card
-* [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest
-  *  version 1.0.2: branch to code a tentative of scheeme User-Cards-Orders-Order
+  * [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest
+  * [version 1.0.2](https://github.com/AlbertProfe/cifojava2022-2/tree/cardsHashMap) : **branch cardsHashMap** to code a _scheeme-tentative_ User-Cards-Orders-Orde
 * version 1.1: Composition with Order class, refactor main scheeme User-Cards-Orders-Order
 * version 1.2: Login
 * version 1.3: Inherence, card
