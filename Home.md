@@ -47,21 +47,22 @@
 ## V1.0 : PaypalCampus (login/user/admin/credit/debit/order)
 
 * version 1.0: credit and debit card
-  * [UML draft](https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing) : UML with debit and credit classes and MVC
-  * [debit/credit draft objects](https://slack-files.com/T0392ANNZV5-F03CPQC6RSB-2b21f52655) : manage purchases with credit/debit card byCard, byMonth, byDate witth HashMaps
-  * [mockUp](https://docs.google.com/document/d/1a6eh-g6DeGKTviDtMQRWOC1IPC7YgUxsWO6aNlBRQig/edit?usp=sharing) : mockup console options paypalCampus
-  * Composition : 
-    * users<**User**> (Users is List)
-    * User has **cards** (cards is List)
-    * cards<String, **Card**> (String : cardNumber)
-    * Card has orders <String, List> (String : byMonthYear, orders is HashMap, List<**Order**>)
-    * Order is Class
+  * Preliminary works **Planning Sprint**
+    * [UML draft](https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing) : UML with debit and credit classes and MVC
+    * [debit/credit draft objects](https://slack-files.com/T0392ANNZV5-F03CPQC6RSB-2b21f52655) : manage purchases with credit/debit card byCard, byMonth, byDate witth HashMaps
+    * [mockUp](https://docs.google.com/document/d/1a6eh-g6DeGKTviDtMQRWOC1IPC7YgUxsWO6aNlBRQig/edit?usp=sharing) : mockup console options paypalCampus
+    * Composition : 
+      * users<**User**> (Users is List)
+      * User has **cards** (cards is List)
+      * cards<String, **Card**> (String : cardNumber)
+      * Card has orders <String, List> (String : byMonthYear, orders is HashMap, List<**Order**>)
+      * Order is Class
     * [objects: user - card - order](https://drive.google.com/file/d/1_THutLsRD-q4ZT8vYCT_c3_kn9CQSU82/view?usp=sharing) 
-  * new classes: order and login
-  * new controllers
-  * new menus
-  * new IO
-  * inherence families : user and card
+    * new classes: order and login
+    * new controllers
+    * new menus
+    * new IO
+    * inherence families : user and card
   * [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest `debit` and `credit`
   * [version 1.0.2](https://github.com/AlbertProfe/cifojava2022-2/tree/cardsHashMap) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order `createUser`  
   * [version 1.0.3](https://github.com/AlbertProfe/cifojava2022-2/tree/bfdbd6d638bf5c775f17632af17e9545de75cd59) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order `fakeUsers`
