@@ -1,11 +1,16 @@
 # Version 1.0: PaypalCampus (login/user/admin/credit/debit/order)
 
-## Description
+## Goal, Why?
 
 This major release will grow the project `MyWorld` in complexity and volume. 
 It will have more classes, thus the Model will grow. And more relationships, the composition will be more elaborated and inherence will be presented.
 
-## Preliminary works: **Planning Sprint**
+
+## Description, For what?
+
+PayPalCampus is an enterprise soft that manages the main operation on a University Campus: teachers, students, and admin staff. All campus' members will have a PayPal style card and they will operate with it around the campus: restaurants, book shops, etc.  
+
+## Preliminary works: **Planning Sprint**, What?
 
 * Preliminary works **Planning Sprint**
     * [UML draft](https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing) : UML with debit and credit classes and MVC
@@ -26,7 +31,7 @@ It will have more classes, thus the Model will grow. And more relationships, the
     * inherence families : user and card
 
 
-## Versions and sprints
+## Versions and sprints, How?
 
 * version 1.0: credit and debit card
   * [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest `debit` and `credit`
