@@ -1,4 +1,4 @@
-# Version 0.1: Basic Project MVC and Domains
+# Version 0.1: MyWorld Basic Project MVC and Domains
 
 ## Description
 
