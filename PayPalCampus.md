@@ -1,0 +1,34 @@
+# Version 1.0: PaypalCampus (login/user/admin/credit/debit/order)
+
+## Description
+
+* version 1.0: credit and debit card
+  * Preliminary works **Planning Sprint**
+    * [UML draft](https://drive.google.com/file/d/1ox2xKVqbqqU__qj0XnNJYKMPlbpWP6Iu/view?usp=sharing) : UML with debit and credit classes and MVC
+    * [debit/credit draft objects](https://slack-files.com/T0392ANNZV5-F03CPQC6RSB-2b21f52655) : manage purchases with credit/debit card byCard, byMonth, byDate witth HashMaps
+    * [mockUp](https://docs.google.com/document/d/1a6eh-g6DeGKTviDtMQRWOC1IPC7YgUxsWO6aNlBRQig/edit?usp=sharing) : mockup console options paypalCampus
+    * Composition : 
+      * users<**User**> (Users is List)
+      * User has **cards** (cards is List)
+      * cards<String, **Card**> (String : cardNumber)
+      * Card has orders <String, List> (String : byMonthYear, orders is HashMap, List<**Order**>)
+      * Order is Class
+    * [objects: user - card - order](https://drive.google.com/file/d/1_THutLsRD-q4ZT8vYCT_c3_kn9CQSU82/view?usp=sharing) 
+    * new classes: order and login
+    * new controllers
+    * new menus
+    * new IO
+    * inherence families : user and card
+  * [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest `debit` and `credit`
+  * [version 1.0.2](https://github.com/AlbertProfe/cifojava2022-2/tree/cardsHashMap) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order `createUser`  
+  * [version 1.0.3](https://github.com/AlbertProfe/cifojava2022-2/tree/bfdbd6d638bf5c775f17632af17e9545de75cd59) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order `fakeUsers`
+  * [version 1.0.4](https://github.com/AlbertProfe/cifojava2022-2/tree/db7019949ec69b8d4527f55812b943d55734e011) : **branch cardsHashMap** to code a tentative of scheme User-Cards-Orders-Order `Menu`, `IOView`, `FrontController` and `UserController`
+* version 1.1: Composition with Order class, refactor main scheme User-Cards-Orders-Order
+* version 1.2: Login
+* version 1.3: Inherence, card
+* version 1.4: Inherence, user
+* version 1.5: admin/user
+* version 1.6: list users
+
+
+
