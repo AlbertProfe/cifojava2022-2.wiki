@@ -66,7 +66,7 @@
   * [version 1.0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/f01d43eda4f39d6777f15a7dfb45f8316a58ffa8): debit and credit card and CardTest `debit` and `credit`
   * [version 1.0.2](https://github.com/AlbertProfe/cifojava2022-2/tree/cardsHashMap) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order `createUser`  
   * [version 1.0.3](https://github.com/AlbertProfe/cifojava2022-2/tree/bfdbd6d638bf5c775f17632af17e9545de75cd59) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order `fakeUsers`
-  * [version 1.0.4](https://github.com/AlbertProfe/cifojava2022-2/tree/bfdbd6d638bf5c775f17632af17e9545de75cd59) : **branch cardsHashMap** to code a tentative of scheme User-Cards-Orders-Order `Menu`, `IOView`, `FrontController` and `UserController`
+  * [version 1.0.4](https://github.com/AlbertProfe/cifojava2022-2/tree/db7019949ec69b8d4527f55812b943d55734e011) : **branch cardsHashMap** to code a tentative of scheme User-Cards-Orders-Order `Menu`, `IOView`, `FrontController` and `UserController`
 * version 1.1: Composition with Order class, refactor main scheme User-Cards-Orders-Order
 * version 1.2: Login
 * version 1.3: Inherence, card
