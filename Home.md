@@ -23,6 +23,6 @@
 ## V0.0 : Basic Project MVC and Domains
 
 
-
 ## V1.0 : PaypalCampus (login/user/admin/credit/debit/order)
 
+## V2.0 : PaypalCampusDB (Maven and DB SQL)
