@@ -1,4 +1,4 @@
-# Version 0: Create Project and basic classes
+# Version 0.0: Create Project and basic classes
 
 ## Description
 
