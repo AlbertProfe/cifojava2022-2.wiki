@@ -20,6 +20,11 @@
 * **Hashmap**
 
 #  Versions
+## V0.0 : MyWorld Create Project and Planning
+
+### Goal and Description
+We are craeting a Java SE project with three classes and five operations to manage a Credit Card.
+
 ## V0.0 : Basic Project MVC and Domains
 
 ### Goal
