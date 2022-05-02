@@ -25,11 +25,15 @@
 ### Goal and Description
 We are craeting a Java SE project with three classes and five operations to manage a Credit Card.
 
-## V0.0 : Basic Project MVC and Domains
+## V0.1 : Basic Project MVC and Domains
 
 ### Goal
 
+From a very basic three-classes project this release makes grown into an MVC pattern with packages, domains, and tests.
+
 ### Description
+
+MyWorld is a console application that manages the main five operations of user-card composition classes: create a user, make a transfer within cards, make a deposit, change the card pin and make a loan.
 
 ## V1.0 : PaypalCampus (login/user/admin/credit/debit/order)
 
