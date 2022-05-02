@@ -18,6 +18,7 @@
 * Work on domains **DDD**: frontcontroller, controller, service, utils, view and model
 * Unitary test (add test domain)
 * **Hashmap**
+* Random class and String opertions
 
 #  Versions
 ## V0.0 : MyWorld Create Project and Planning
