@@ -25,4 +25,10 @@
 
 ## V1.0 : PaypalCampus (login/user/admin/credit/debit/order)
 
+Goal
+This major release will grow the project MyWorld in complexity and volume. It will have more classes, thus the Model will grow. And more relationships, the composition will be more elaborated and inherence will be presented.
+
+Description
+PayPalCampus is an enterprise console application that manages the main operations on a University Campus performed by: teachers, students, and admin staff. All campus' members will have a PayPal-style card and they will operate with it around the campus: restaurants, book shops, etc.
+
 ## V2.0 : PaypalCampusDB (Maven and DB SQL)
