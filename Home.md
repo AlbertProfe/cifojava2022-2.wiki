@@ -24,13 +24,13 @@
 ## V0.0 : MyWorld Create Project and Planning
 
 ### Goal and Description
-We are craeting a Java SE project with three classes and five operations to manage a Credit Card.
+We are creating a Java SE project with three classes and five operations to manage a Credit Card.
 
 ## V0.1 : Basic Project MVC and Domains
 
 ### Goal
 
-From a very basic three-classes project this release through intense refactoring transforms into an MVC pattern with packages, domains, and tests.
+From a very basic three-classes project we transform this release (through intense refactoring) into an MVC pattern with packages, domains, and tests.
 
 ### Description
 
