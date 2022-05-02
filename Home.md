@@ -30,7 +30,7 @@ We are craeting a Java SE project with three classes and five operations to mana
 
 ### Goal
 
-From a very basic three-classes project this release makes grown into an MVC pattern with packages, domains, and tests.
+From a very basic three-classes project this release through intense refactoring transforms into an MVC pattern with packages, domains, and tests.
 
 ### Description
 
