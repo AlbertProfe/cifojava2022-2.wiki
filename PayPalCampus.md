@@ -43,7 +43,8 @@ PayPalCampus is an enterprise console application that manages the main operatio
     * [version 1.0.4.1](https://github.com/AlbertProfe/cifojava2022-2/tree/e8c0499dd6b552842359e091938a170ec75a8850) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order `IOView`, `FrontController` and `UserController` to work with utilities, random, listMembers and `createPassword`, `createEmail`, `createCardType`, `createCardPin` and `createCardNumber`
     * [version 1.0.4.2](https://github.com/AlbertProfe/cifojava2022-2/tree/ff57700d8b1ec7628bece451ae98f9bcbd1e8c3f) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order, `showCardsByUser()` and `getCardsByUser()` previous to `buy()`
     * [version 1.0.4.3](https://github.com/AlbertProfe/cifojava2022-2/tree/aff3caea7a5790d86197d808798b5cc8ed472cd6) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order, `showAndPickLoop()` previous to `buy()`, so `showAndPickLoop()` => `showCardsByUser()` => `getCardsByUser()` and `buyRequest` `HashMap<String, String>` to finish `buy()` in `view/IOView`,  `buy()`  _tentative_ in `controller/CardController`
-    * [version 1.0.4.4]() : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order,  `buy()` _refactor_ in `controller/CardController`
+    * [version 1.0.4.4](https://github.com/AlbertProfe/cifojava2022-2/tree/6701a9893e292860ee65d238af6c4e2af952a781) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order,  `buy()` _refactor_ in `controller/CardController`
+      * output: [execution console](https://docs.google.com/document/d/1AE2-FSaucLuqS5TBX83r72U-ryFW3VlYk1XxLDo58MQ/edit?usp=sharing)
 * version 1.1: Composition with Order class, refactor main scheme User-Cards-Orders-Order
 * version 1.2: Login
 * version 1.3: Inherence, card
