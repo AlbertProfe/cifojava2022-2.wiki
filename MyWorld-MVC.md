@@ -5,8 +5,8 @@ From a very basic three-classes project we transform this release (through inten
 
 ## Description
 MyWorld is a console application that manages the main five operations of user-card composition classes: create a user, make a transfer within cards, make a deposit, change the card pin and make a loan.
-## Description
 
+## Versions
 
 * [version 0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/7c2992ef72461d7f91f88b9a223e88cf7880d847): basic project approach, just 3 classes, **main**, and **user-card**
 * [version 0.1](https://github.com/AlbertProfe/cifojava2022-2/tree/02258160d1c9db1556dc2033b7fcca1c5dbe0a17): implement four **features**: createUser, changePin, transfer, deposit
