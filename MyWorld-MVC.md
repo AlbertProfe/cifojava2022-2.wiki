@@ -1,5 +1,10 @@
 # Version 0.1: MyWorld Basic Project MVC and Domains
 
+## Goal
+From a very basic three-classes project we transform this release (through intense refactoring) into an MVC pattern with packages, domains, and tests.
+
+## Description
+MyWorld is a console application that manages the main five operations of user-card composition classes: create a user, make a transfer within cards, make a deposit, change the card pin and make a loan.
 ## Description
 
 
