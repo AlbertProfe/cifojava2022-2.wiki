@@ -49,7 +49,7 @@ PayPalCampus is an enterprise console application that manages the main operatio
     * [version 1.0.4.6](https://github.com/AlbertProfe/cifojava2022-2/tree/9a3f39257015caa7c60ae7ed21a4e1889ca8869c) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order, refactor `buy()` in `IOView`, `createCard()`
     * [version 1.0.4.7](https://github.com/AlbertProfe/cifojava2022-2/tree/374f8c8f30f301760bc0618c02195969d5210e38) : **branch cardsHashMap** to code a _scheme-tentative_ User-Cards-Orders-Order, refactor `buy()` in `IOView`  
 * [version 1.1](https://github.com/AlbertProfe/cifojava2022-2/tree/d46cecaf8f878dc2774df2447dfc4d92684a7189): Composition with Order class, refactor main scheme User-Cards-Orders-Order, [pull-request](https://github.com/AlbertProfe/cifojava2022-2/tree/d46cecaf8f878dc2774df2447dfc4d92684a7189) from **branch cardsHashMap**
-* version 1.2: Login
+* [version 1.2](https://github.com/AlbertProfe/cifojava2022-2/tree/81874794f8a014202b644868475345e92ef9de26): Login
 * version 1.3: Inherence, card
 * version 1.4: Inherence, user
 * version 1.5: admin/user
