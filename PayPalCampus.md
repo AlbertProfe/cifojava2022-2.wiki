@@ -52,10 +52,10 @@ PayPalCampus is an enterprise console application that manages the main operatio
 * [version 1.2](https://github.com/AlbertProfe/cifojava2022-2/tree/81874794f8a014202b644868475345e92ef9de26): `Login` feature
   * [version 1.2.1](https://github.com/AlbertProfe/cifojava2022-2/tree/2e80a607bfbb89b5f3ba2518edfb33416f225d9b): `printData` feature
   *  [output](https://docs.google.com/document/d/1DcCladM82SlAjYX0wG6wobVZOR-jExDlD_oGo571Jpw/edit?usp=sharing)
-* version 1.3: Inherence, card
-* version 1.4: Inherence, user
-* version 1.5: admin/user
-* version 1.6: list users
+* version 1.3: ~~Inherence, card~~ to version 2.x
+* version 1.4: ~~Inherence, user~~ to version 2.x
+* version 1.5: ~~admin/user~~ to version 2.x
+* version 1.6: ~~list users~~ to version 2.x
 
 
 
