@@ -11,7 +11,7 @@ PayPalCampus is an enterprise console application that manages the main operatio
 
 ## Preliminary works: **Planning Sprint**
 
-
+[study how to connect java project to DB H2](https://github.com/AlbertProfe/cifojava2022-4)
 
 
 ## Versions and sprints
