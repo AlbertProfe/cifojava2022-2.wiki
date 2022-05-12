@@ -45,7 +45,7 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
   * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/8fd0c15a187cca92da7c094cec4b1d0a20608bbf) : [migrate](https://www.jetbrains.com/help/idea/convert-a-regular-project-into-a-maven-project.html) to MAVEN
     * you can open an existing non-Maven project and add a Maven support via IntelliJ IDEA UI.
     * now with `POM` file
-  * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/fc4bc574f4c2e0c0e189c6e292b0f345e95bd13a) : add classes and xml files to save data to DB H2
+  * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/fc4bc574f4c2e0c0e189c6e292b0f345e95bd13a) : add classes and xml files to save data to DB H2, check [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
     * create H2 db at local source
     * define `persistence.xml` with a `unit-perisistence`
     * repository (DAO) class
