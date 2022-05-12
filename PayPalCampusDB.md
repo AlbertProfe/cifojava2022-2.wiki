@@ -11,7 +11,32 @@ PayPalCampus is an enterprise console application that manages the main operatio
 
 ## Preliminary works: **Planning Sprint**
 
-[study how to connect java project to DB H2](https://github.com/AlbertProfe/cifojava2022-4)
+[study how to connect java project to DB H2](https://github.com/AlbertProfe/cifojava2022-4/wiki)
+
+There are 3 main ways to do it:
+
+### (1) Java JDBC : demoMavenH2
+
+
+Java™ database connectivity (JDBC) is the JavaSoft specification of a standard application programming interface (API) that allows Java programs to access database management systems. The JDBC API consists of a set of interfaces and classes written in the Java programming language.
+
+
+Since [JDBC](https://www.ibm.com/docs/en/informix-servers/12.10?topic=started-what-is-jdbc) is a standard specification, one Java program that uses the JDBC API can connect to any database management system (DBMS), as long as a driver exists for that particular DBMS.
+
+Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2) 
+
+
+### (2) Entity Manager API: test-hibernate-jpa
+
+Java Persistence API is a Java Specification and Standard for Object Relational Mapping (ORM). In Object Relational Mapping we create Java Objects which represents the database entities. ORM also provides an EntityManager which provides methods to create, delete, update and find the objects from database. 
+
+
+
+Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
+
+
+### (3) JPA Data Spring Boot : libraryH2Command
+Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/libraryH2Command) 
 
 
 ## Versions and sprints
@@ -20,7 +45,7 @@ PayPalCampus is an enterprise console application that manages the main operatio
   * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/8fd0c15a187cca92da7c094cec4b1d0a20608bbf) : migrate to MAVEN
   * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/fc4bc574f4c2e0c0e189c6e292b0f345e95bd13a) : add classes to save data to DB H2
 * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/6e7aa3432501ef9c63404226554b86432518a94e) : Merge pull request #9 from AlbertProfe/toMaven
-* [version 2.1](https://github.com/AlbertProfe/cifojava2022-2/tree/d4ba0d4c933cc965735d2c4b9a346e1f0fdd9c95) : refactor model to DB H2 with: card
+* [version 2.1](https://github.com/AlbertProfe/cifojava2022-2/tree/d4ba0d4c933cc965735d2c4b9a346e1f0fdd9c95) : refactor model to DB H2 with: `card`
   * `@Entity`,
   * `@Table`,
   * `@Transient`, [Serializable Objects](https://docs.oracle.com/javase/tutorial/jndi/objects/serial.html#:~:text=To%20serialize%20an%20object%20means,interface%20or%20its%20subinterface%2C%20java.) : this field will not be saved to H2 because is not to be serialized, it indicates that a field is not to be persisted in the database.
@@ -30,5 +55,5 @@ PayPalCampus is an enterprise console application that manages the main operatio
             `joinColumns=@JoinColumn(name="USER_ID")`
     `))`, [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
   * `@Column`,
-* [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: user
-* [version 2.3]() : refactor model to DB H2 with: order
+* [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: `user`
+* [version 2.3]() : refactor model to DB H2 with: `order`
