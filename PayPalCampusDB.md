@@ -53,7 +53,8 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
   * `@ElementCollection`,
   * `@CollectionTable( name="CARDS_BY_USER",`
             `joinColumns=@JoinColumn(name="USER_ID")`
-    `))`, [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
+    `))`
+     * [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
   * `@Column`,
 * [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: `user`
 * [version 2.3]() : refactor model to DB H2 with: `order`
