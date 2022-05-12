@@ -47,6 +47,7 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
     * create H2 db at local source
     * define `persistence.xml` with a `unit-perisistence`
     * repository (DAO) class
+    * `Entity Manager` and `Entity Manager Factory` `Utils`
 * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/6e7aa3432501ef9c63404226554b86432518a94e) : Merge pull request #9 from AlbertProfe/toMaven
 * [version 2.1](https://github.com/AlbertProfe/cifojava2022-2/tree/d4ba0d4c933cc965735d2c4b9a346e1f0fdd9c95) : refactor model to DB H2 with: `card`
   * `@Entity`,
