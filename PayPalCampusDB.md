@@ -50,11 +50,13 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
   * `@Table`,
   * `@Transient`, [Serializable Objects](https://docs.oracle.com/javase/tutorial/jndi/objects/serial.html#:~:text=To%20serialize%20an%20object%20means,interface%20or%20its%20subinterface%2C%20java.) : this field will not be saved to H2 because is not to be serialized, it indicates that a field is not to be persisted in the database.
   * `@GeneratedValue(strategy = GenerationType.AUTO)`,
-  * `@ElementCollection`
-  *        @CollectionTable( 
-               name = "CARDS_BY_USER",
-               joinColumns = @JoinColumn(name = "USER_ID")
-           )
+  * `@ElementCollection`, to write an ArrayList java to a field register db as string.
+  * `@CollectionTable`, to  write an ArrayList java to new table created by H2-hibernate-annotation with the array-elements as a column
+
+               @CollectionTable( 
+                  name = "CARDS_BY_USER",
+                  joinColumns = @JoinColumn(name = "USER_ID")
+               )
      * [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
   * `@Column`,
 * [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: `user`
