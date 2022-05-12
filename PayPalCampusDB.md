@@ -28,6 +28,6 @@ PayPalCampus is an enterprise console application that manages the main operatio
   * `@ElementCollection`,
   * `@CollectionTable( name="CARDS_BY_USER",`
             `joinColumns=@JoinColumn(name="USER_ID")`
-    `))`,
+    `))`, [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
   * `@Column`,
  
