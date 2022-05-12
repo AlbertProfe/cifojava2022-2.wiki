@@ -23,7 +23,7 @@ PayPalCampus is an enterprise console application that manages the main operatio
 * [version 2.1](https://github.com/AlbertProfe/cifojava2022-2/tree/d4ba0d4c933cc965735d2c4b9a346e1f0fdd9c95) : refactor model to DB H2 with:
   * `@Entity`,
   * `@Table`,
-  * `@Transient`,
+  * `@Transient`, [Serializable Objects](https://docs.oracle.com/javase/tutorial/jndi/objects/serial.html#:~:text=To%20serialize%20an%20object%20means,interface%20or%20its%20subinterface%2C%20java.) : this field will not be saved to H2 because is not to be serialized, it indicates that a field is not to be persisted in the database.
   * `@GeneratedValue(strategy = GenerationType.AUTO)`,
   * `@ElementCollection`,
   * `@CollectionTable( name="CARDS_BY_USER",`
