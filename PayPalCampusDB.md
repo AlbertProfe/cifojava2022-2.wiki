@@ -30,4 +30,5 @@ PayPalCampus is an enterprise console application that manages the main operatio
             `joinColumns=@JoinColumn(name="USER_ID")`
     `))`, [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
   * `@Column`,
-* [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/d4ba0d4c933cc965735d2c4b9a346e1f0fdd9c95) : refactor model to DB H2 with: user
+* [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: user
+* [version 2.3]() : refactor model to DB H2 with: order
