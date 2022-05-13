@@ -47,6 +47,7 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
     * now with `POM` file
   * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/fc4bc574f4c2e0c0e189c6e292b0f345e95bd13a) : add classes and xml files to save data to DB H2, check [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
     * create H2 db at local source
+     * [url connection](https://cifojava2022.slack.com/archives/C03FAGHSF32/p1652095490230429)
     * define `persistence.xml` with a `unit-perisistence`
     * repository (DAO) class
     * `Entity Manager` and `Entity Manager Factory` `Utils`
