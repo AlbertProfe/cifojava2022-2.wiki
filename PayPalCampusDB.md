@@ -44,6 +44,7 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
 * Commit #2.0.0 **branch** to test `maven-H2-EntityManagerFactory`, that is we wil try the way (2) **Entity Manager API: test-hibernate-jpa**
   * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/8fd0c15a187cca92da7c094cec4b1d0a20608bbf) : [migrate](https://www.jetbrains.com/help/idea/convert-a-regular-project-into-a-maven-project.html) to MAVEN
     * you can open an existing non-Maven project and add a Maven support via IntelliJ IDEA UI.
+      * intellijidea [add](https://cifojava2022.slack.com/archives/C03FAGHSF32/p1652095490230429) framework suppord
     * now with `POM` file
   * [version 2.0.0](https://github.com/AlbertProfe/cifojava2022-2/tree/fc4bc574f4c2e0c0e189c6e292b0f345e95bd13a) : add classes and xml files to save data to DB H2, check [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
     * create H2 db at local source
