@@ -70,7 +70,7 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
                )
      * [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
   * `@Column`,
-* [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: `user` and `order` and create Query in `UserRepository`
+* [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: `user` and `order` and create `JPQL` Query in `UserRepository`
   * `manager.createQuery()` 
 
              List<User> resultsUserFound = 
