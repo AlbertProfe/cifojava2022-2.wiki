@@ -80,6 +80,6 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
   * Folder tree project `maven`![Folder Tree v2.2](https://drive.google.com/uc?id=1KVsnoGU7unxUUKHSd-c6B0O59HwAmtlj) 
 * [version 2.3](https://github.com/AlbertProfe/cifojava2022-2/tree/ccbb7a9f1710672b5decdcef6605f7850e011d4f) : refactor to test `getUserByEnmail()`, `getAllUsers()`, `UserRepository`, `UserService` with query and `CardRepository`, `OrderRepository` and `test`
   * DB H2 scheme, `User`, `Card` and `Order`![DB H2 sheme](https://drive.google.com/uc?id=1sPaREPn6vKcrZwfY0VryD64WZLV-TKJJ) 
-* [version 2.4](https://github.com/AlbertProfe/cifojava2022-2/tree/7e7f20c6cee98a36737a25e61358d67935f453f1) : [refactor](https://drive.google.com/drive/folders/1EFYEzTDTtTXHYkTGdaDI4qYRHOFk48R3?usp=sharing) `createUser()` in `UserController` from `List<>` to `UerRepository` and H2 BD
+* [version 2.4](https://github.com/AlbertProfe/cifojava2022-2/tree/7e7f20c6cee98a36737a25e61358d67935f453f1) : after `repository domain`, need to [refactor](https://drive.google.com/drive/folders/1EFYEzTDTtTXHYkTGdaDI4qYRHOFk48R3?usp=sharing) `controller domain`. To start with `createUser()` in `UserController` from `List<>` to `UerRepository` linked to H2 BD
 
 
