@@ -70,6 +70,7 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
                )
      * [Java Persistence/ElementCollection](https://en.wikibooks.org/wiki/Java_Persistence/ElementCollection)
   * `@Column`,
+  * [UML](https://drive.google.com/file/d/1EFK_AGyeZjDosGr_mHSlLW-JM_6R0mGU/view?usp=sharinghttps://drive.google.com/file/d/1EFK_AGyeZjDosGr_mHSlLW-JM_6R0mGU/view?usp=sharing) project `card`   ![UML v2.2](https://drive.google.com/uc?id=1EFK_AGyeZjDosGr_mHSlLW-JM_6R0mGU) 
 * [version 2.2](https://github.com/AlbertProfe/cifojava2022-2/tree/0fb60e02cb1a844b03eb4ee7bb268c3ec7f363b0) : refactor model to DB H2 with: `user` and `order` and create `JPQL` Query in `UserRepository`
   * `manager.createQuery()` 
 
@@ -77,5 +78,5 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
                  manager.createQuery("SELECT user FROM User user WHERE user.email LIKE :email")
                 .setParameter("email", userEmail).getResultList();
   * Folder tree project `maven`   ![Folder Tree v2.2](https://drive.google.com/uc?id=1KVsnoGU7unxUUKHSd-c6B0O59HwAmtlj) 
-  * [UML](https://drive.google.com/file/d/1EFK_AGyeZjDosGr_mHSlLW-JM_6R0mGU/view?usp=sharinghttps://drive.google.com/file/d/1EFK_AGyeZjDosGr_mHSlLW-JM_6R0mGU/view?usp=sharing) project `card`   ![UML v2.2](https://drive.google.com/uc?id=1EFK_AGyeZjDosGr_mHSlLW-JM_6R0mGU) 
+
 * [version 2.3](https://github.com/AlbertProfe/cifojava2022-2/tree/ccbb7a9f1710672b5decdcef6605f7850e011d4f) : refactor to test `getUserByEnmail`, `UserRpository`, `UserService` with query and `CardRepository`, `OrderRepository` and `test`
