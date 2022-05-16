@@ -77,9 +77,8 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
              List<User> resultsUserFound = 
                  manager.createQuery("SELECT user FROM User user WHERE user.email LIKE :email")
                 .setParameter("email", userEmail).getResultList();
-  * Folder tree project `maven`   ![Folder Tree v2.2](https://drive.google.com/uc?id=1KVsnoGU7unxUUKHSd-c6B0O59HwAmtlj) 
-
+  * Folder tree project `maven`![Folder Tree v2.2](https://drive.google.com/uc?id=1KVsnoGU7unxUUKHSd-c6B0O59HwAmtlj) 
 * [version 2.3](https://github.com/AlbertProfe/cifojava2022-2/tree/ccbb7a9f1710672b5decdcef6605f7850e011d4f) : refactor to test `getUserByEnmail`, `UserRpository`, `UserService` with query and `CardRepository`, `OrderRepository` and `test`
-  * ![DB H2 sheme](https://drive.google.com/uc?id=1sPaREPn6vKcrZwfY0VryD64WZLV-TKJJ) : DB H2 sheme, `User`, `Card` and `Order`
+  * DB H2 sheme, `User`, `Card` and `Order`![DB H2 sheme](https://drive.google.com/uc?id=1sPaREPn6vKcrZwfY0VryD64WZLV-TKJJ) 
 
 
