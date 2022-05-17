@@ -81,8 +81,8 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
 * [version 2.3](https://github.com/AlbertProfe/cifojava2022-2/tree/ccbb7a9f1710672b5decdcef6605f7850e011d4f) : refactor to test `getUserByEnmail()`, `getAllUsers()`, `UserRepository`, `UserService` with query and `CardRepository`, `OrderRepository` and `test`
   * DB H2 scheme, `User`, `Card` and `Order`![DB H2 sheme](https://drive.google.com/uc?id=1sPaREPn6vKcrZwfY0VryD64WZLV-TKJJ) 
 * [version 2.4](https://github.com/AlbertProfe/cifojava2022-2/tree/7e7f20c6cee98a36737a25e61358d67935f453f1) : after `repository domain`, need to [refactor](https://drive.google.com/drive/folders/1EFYEzTDTtTXHYkTGdaDI4qYRHOFk48R3?usp=sharing) `controller domain`. To start with `createUser()` in `UserController` from `List<>` to `UerRepository` linked to H2 BD
-   * [version 2.4.1]() : refactor `controller domain`: `UserController` from `List<>` to `UerRepository` linked to H2 BD
-   * [version 2.4.2]() : refactor `controller domain`: `cardController` from `List<>` to `cardRepository` linked to H2 BD
+   * [version 2.4.1](https://github.com/AlbertProfe/cifojava2022-2/tree/90dede7bc5fad93119b8af404e73db15bb52247b) : refactor `controller domain`: `UserController` from `List<>` to `UerRepository` linked to H2 BD. [get cards by user](https://drive.google.com/drive/folders/1dmnroH-FRmSGStlBgFKxem6ndNKRDixI?usp=sharing),  [get user emails](https://drive.google.com/drive/folders/1xbAN3DV6vilUqFlDJPjpk1kkdyalqusO?usp=sharing), [print members](https://drive.google.com/drive/folders/11A9sgQi_VqR6XW9HGR6af5CJrdXYRT-D?usp=sharing),
+   * [version 2.4.2]() : refactor `controller domain`: `cardController` from `List<>` to `cardRepository` linked to H2 BD, [create card](https://drive.google.com/drive/folders/13KrQ9zz4yq2er6YukcnUIIG9PgwyRyFy?usp=sharing), changePin, transfer, deposit and buy
 
 
 
