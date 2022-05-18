@@ -89,5 +89,8 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
    * [version 2.4.5](https://github.com/AlbertProfe/cifojava2022-2/tree/c9e94cb3ea7cdb9aea8c1e2087ccd86fcc02603f) : refactor `deposit()` in `CardController`,  `IOView` to show cards to deposit amount
    * [version 2.4.6](https://github.com/AlbertProfe/cifojava2022-2/tree/a53dc9389e2c08db8aa5033d1e2b7738c0c3ea7c) : refactor  `buy()` in `CardController`, `IOView` to show cards and buy
 
+***
+
+[output paypalcampusdb 2.4.6](https://drive.google.com/drive/folders/1g6_H95ZL0k5Ew-MlUBT5N5LQI4HauoYV?usp=sharing)
 
 
