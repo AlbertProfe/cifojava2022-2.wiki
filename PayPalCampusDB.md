@@ -86,7 +86,7 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/library
    * [version 2.4.3](https://github.com/AlbertProfe/cifojava2022-2/tree/0615517cfbb66b570f2e377d0ae8622188a3ddfd) : refactor `controller domain`: `cardController` from `List<>` to `cardRepository` linked to H2 BD, `changePin()`, `IOView` to show cards
    * [version 2.4.4](https://github.com/AlbertProfe/cifojava2022-2/tree/9499607d2e4fbb8a46f4b2d1ec05587fb88a13cb) : refactor `controller domain`: `cardController` from `List<>` to `cardRepository` linked to H2 BD, `transfer()`, `IOView` to show cards and user email destination
    * [version 2.4.5](https://github.com/AlbertProfe/cifojava2022-2/tree/c9e94cb3ea7cdb9aea8c1e2087ccd86fcc02603f) : refactor `controller domain`: `cardController` from `List<>` to `cardRepository` linked to H2 BD, `deposit()`, `IOView` to show cards to deposit amount
-   * [version 2.4.6]() : refactor `controller domain`: `cardController` from `List<>` to `cardRepository` linked to H2 BD, `buy()`
+   * [version 2.4.6](https://github.com/AlbertProfe/cifojava2022-2/tree/a53dc9389e2c08db8aa5033d1e2b7738c0c3ea7c) : refactor `controller domain`: `cardController` from `List<>` to `cardRepository` linked to H2 BD, `buy()`
 
 
 
